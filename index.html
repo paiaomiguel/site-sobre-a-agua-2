@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Água que Sobra, Água que Falta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Work+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="nivel-agua" id="nivelAgua" aria-hidden="true"></div>
+
+<header class="topo">
+  <div class="topo__marca">H<span>2</span>O</div>
+  <nav class="topo__nav">
+    <a href="#importancia">Importância</a>
+    <a href="#torneira">A torneira</a>
+    <a href="#desperdicio">Desperdício</a>
+    <a href="#atitudes">Atitudes</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <svg class="hero__onda" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path class="onda onda--1" d="M0,120 C 240,180 480,60 720,110 C 960,160 1200,80 1440,130 L1440,220 L0,220 Z"></path>
+      <path class="onda onda--2" d="M0,150 C 240,90 480,190 720,140 C 960,90 1200,170 1440,120 L1440,220 L0,220 Z"></path>
+    </svg>
+    <div class="hero__conteudo">
+      <p class="eyebrow">97,5% da água do planeta é salgada. Só 2,5% é doce — e quase toda ela é gelo.</p>
+      <h1>A água que a gente <em>deixa escorrer</em><br>é a água que vai <em>faltar</em>.</h1>
+      <p class="hero__sub">Menos de 1% de toda a água da Terra está disponível e acessível para consumo humano. Este site mostra o que ela vale, para onde ela vai — e como recuperar o que ainda dá tempo.</p>
+      <a href="#torneira" class="botao">Ver quanto já vazou hoje ↓</a>
+    </div>
+  </section>
+
+  <!-- IMPORTÂNCIA -->
+  <section id="importancia" class="importancia">
+    <h2 class="titulo-secao">O que a água sustenta</h2>
+    <p class="secao-intro">Toda célula viva depende dela. Nenhuma tecnologia substitui a água — só a molécula H₂O faz o que ela faz.</p>
+
+    <div class="grade-fatos">
+      <article class="fato">
+        <span class="fato__numero">60%</span>
+        <h3>do corpo humano</h3>
+        <p>é água. Ela regula a temperatura, transporta nutrientes e elimina toxinas — sem ela, o corpo para em poucos dias.</p>
+      </article>
+      <article class="fato">
+        <span class="fato__numero">70%</span>
+        <h3>da agricultura mundial</h3>
+        <p>depende de irrigação. Cada alimento no prato carrega um volume invisível de água usado para produzi-lo.</p>
+      </article>
+      <article class="fato">
+        <span class="fato__numero">2,2 bi</span>
+        <h3>de pessoas</h3>
+        <p>ainda vivem sem acesso seguro à água potável, segundo a ONU. A escassez já não é um risco futuro — é presente.</p>
+      </article>
+      <article class="fato">
+        <span class="fato__numero">1</span>
+        <h3>recurso, sem substituto</h3>
+        <p>Diferente de petróleo ou carvão, a água doce não tem alternativa sintética viável em escala. O que se perde, se perde de verdade.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- TORNEIRA INTERATIVA (elemento assinatura) -->
+  <section id="torneira" class="torneira">
+    <div class="torneira__texto">
+      <h2 class="titulo-secao titulo-secao--claro">A torneira que ninguém fecha</h2>
+      <p>Uma torneira pingando gasta, em média, <strong>46 litros por dia</strong> — quase um mês de água potável para uma pessoa, jogado fora gota a gota. O contador ao lado está rodando desde que você abriu esta página.</p>
+      <p class="torneira__nota">Isso é só o vazamento. Multiplique por milhões de torneiras, no país inteiro, todos os dias.</p>
+    </div>
+
+    <div class="torneira__visual">
+      <svg class="torneira__svg" viewBox="0 0 200 260" aria-hidden="true">
+        <rect x="70" y="0" width="60" height="34" rx="6" fill="var(--metal)"/>
+        <rect x="92" y="28" width="16" height="30" fill="var(--metal)"/>
+        <circle class="gota-caindo" cx="100" cy="60" r="6"/>
+        <ellipse cx="100" cy="235" rx="70" ry="14" fill="var(--barro-escuro)" opacity="0.35"/>
+        <path class="pote" d="M55,150 L145,150 L138,235 Q100,248 62,235 Z" fill="none" stroke="var(--metal)" stroke-width="3"/>
+        <clipPath id="clipPote">
+          <path d="M57,152 L143,152 L137,233 Q100,245 63,233 Z"/>
+        </clipPath>
+        <rect id="aguaPote" clip-path="url(#clipPote)" x="55" y="238" width="90" height="0" fill="var(--gota)"/>
+      </svg>
+
+      <div class="torneira__marcador">
+        <span class="torneira__valor" id="contadorLitros">0,000</span>
+        <span class="torneira__unidade">litros perdidos nesta visita</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESPERDÍCIO -->
+  <section id="desperdicio" class="desperdicio">
+    <h2 class="titulo-secao">Onde a água escorre sem a gente perceber</h2>
+    <p class="secao-intro">Compare o hábito comum com a alternativa consciente. A diferença, multiplicada por uma cidade, é enorme.</p>
+
+    <div class="comparativos">
+      <article class="comparativo">
+        <h3>Banho</h3>
+        <div class="barra-comparativo">
+          <div class="barra barra--ruim" style="--valor: 90%;"><span>Banho de 15 min<strong>180&nbsp;L</strong></span></div>
+          <div class="barra barra--bom" style="--valor: 25%;"><span>Banho de 5 min, chuveiro fechado ao ensaboar<strong>45&nbsp;L</strong></span></div>
+        </div>
+      </article>
+
+      <article class="comparativo">
+        <h3>Escovar os dentes</h3>
+        <div class="barra-comparativo">
+          <div class="barra barra--ruim" style="--valor: 60%;"><span>Torneira aberta o tempo todo<strong>12&nbsp;L</strong></span></div>
+          <div class="barra barra--bom" style="--valor: 8%;"><span>Torneira fechada, só para enxaguar<strong>1,5&nbsp;L</strong></span></div>
+        </div>
+      </article>
+
+      <article class="comparativo">
+        <h3>Lavar a calçada</h3>
+        <div class="barra-comparativo">
+          <div class="barra barra--ruim" style="--valor: 100%;"><span>Mangueira aberta, 20 min<strong>200&nbsp;L</strong></span></div>
+          <div class="barra barra--bom" style="--valor: 15%;"><span>Vassoura + balde<strong>15&nbsp;L</strong></span></div>
+        </div>
+      </article>
+
+      <article class="comparativo">
+        <h3>Lavar louça</h3>
+        <div class="barra-comparativo">
+          <div class="barra barra--ruim" style="--valor: 55%;"><span>Torneira aberta o tempo todo<strong>105&nbsp;L</strong></span></div>
+          <div class="barra barra--bom" style="--valor: 18%;"><span>Ensaboar com torneira fechada<strong>35&nbsp;L</strong></span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ATITUDES -->
+  <section id="atitudes" class="atitudes">
+    <h2 class="titulo-secao">O que dá para fazer, a partir de agora</h2>
+    <ul class="lista-atitudes">
+      <li><strong>Conserte vazamentos.</strong> Um pingo de torneira parece pequeno; em um mês, vira uma banheira cheia.</li>
+      <li><strong>Feche o registro ao ensaboar.</strong> No banho e na louça, a água só precisa correr para enxaguar.</li>
+      <li><strong>Reaproveite a água da máquina de lavar</strong> para limpar quintal, calçada ou vaso sanitário.</li>
+      <li><strong>Regue plantas no fim da tarde.</strong> Evita a evaporação rápida do sol forte e economiza litros por rega.</li>
+      <li><strong>Troque a mangueira pelo balde</strong> ao lavar carro ou calçada — a diferença passa de 150 litros por lavagem.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <svg class="rodape__onda" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C 240,90 480,10 720,50 C 960,90 1200,20 1440,60 L1440,100 L0,100 Z"></path>
+  </svg>
+  <p>Cada gota conta. O que você economiza hoje é o que ainda existirá amanhã.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
